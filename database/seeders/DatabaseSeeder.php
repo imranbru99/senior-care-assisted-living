@@ -249,5 +249,7 @@ Staff: care-facing records and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
